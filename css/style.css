@@ -1,0 +1,23 @@
+h1{
+    width: 400px;
+    height: 50px;
+    border: 1px solid black;
+    
+}
+div{
+    width: 250px;
+    height: 350px;
+    border: 2px dashed rgb(238, 111, 26);
+}
+h2{
+    background-color: black;
+    color: aliceblue;
+}
+p{
+    background-color: black;
+    color: aliceblue;
+}
+button{
+    background-color: blue;
+    color: aliceblue;
+}
